@@ -1,0 +1,17 @@
+﻿[ERROR] 12:05:26 PrismaClientValidationError: 
+Invalid `prisma.issueTimeline.create()` invocation in
+/app/src/routes/issues.ts:84:32
+
+  81 });
+  82 
+  83 // Initial timeline entry
+ΓåÆ 84 await prisma.issueTimeline.create({
+       data: {
+         issueId: "cmm69y3iz0001kzokuv9e4bph",
+         status: "PENDING",
+                 ~~~~~~~~~
+         note: "Issue submitted by citizen"
+       }
+     })
+
+Invalid value for argument `status`. Expected IssueStatus.
